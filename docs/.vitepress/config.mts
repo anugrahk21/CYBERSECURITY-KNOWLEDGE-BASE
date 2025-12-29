@@ -29,13 +29,13 @@ export default defineConfig({
       {
         text: '02 - Network Security',
         items: [
-           // { text: 'OSI Model', link: '/02-network-security/osi-model' }
+          { text: 'Coming Soon', link: '/02-network-security/coming-soon' },
         ]
       },
       {
         text: '03 - Tools & Lab',
         items: [
-           // { text: 'Burp Suite Setup', link: '/03-tools/burp-suite' }
+          { text: 'Coming Soon', link: '/03-tools/coming-soon' },
         ]
       }
     ],
@@ -46,9 +46,9 @@ export default defineConfig({
 
     footer: {
       message: 'Built with VitePress. Learning one exploit at a time.',
-      copyright: 'Copyright © 2024 Anugrah'
+      copyright: 'Copyright © 2025 Anugrah'
     },
-    
+
     search: {
       provider: 'local'
     }
